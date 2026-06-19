@@ -1,0 +1,6 @@
+{
+  "name": "Electronics E-Commerce UI",
+  "description": "A modern responsive electronics e-commerce storefront with a beautiful eye-pleasing light theme, elegant typography, and native Azerbaijani localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
